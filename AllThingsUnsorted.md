@@ -40,3 +40,5 @@
   * great material for thesis as it covers practical side of hosting the server for WebRTC
  * https://www.youtube.com/watch?v=PEXnbTyygi4
   * Updates as of 2017 October
+ * https://www.youtube.com/watch?v=m9QxBc0OeoI
+  * On squiggle's architecture(?)
