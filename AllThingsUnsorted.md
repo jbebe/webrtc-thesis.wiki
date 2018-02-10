@@ -8,6 +8,7 @@
 ## Notes
 
  * [Adapter.js](https://github.com/webrtc/adapter) is useful
+ * Support for IE and Safari [[link]](https://skylink.io/plugin/)
 
 ## Topics to cover
 
