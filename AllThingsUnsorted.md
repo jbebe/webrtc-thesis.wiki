@@ -5,6 +5,10 @@
  * What about media-gateways? Say, I want to call a VoIP phone.
  * Should I use SSL? It says this kind of protocol really needs a secure channel.
 
+## Notes
+
+ * [Adapter.js](https://github.com/webrtc/adapter) is useful
+
 ## Topics to cover
 
  * Obviously, "What is WebRTC?"
