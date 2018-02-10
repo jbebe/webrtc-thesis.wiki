@@ -35,6 +35,7 @@
  * https://bloggeek.me/how-many-users-webrtc-call/
  * If you have time: https://hpbn.co/
  * https://testrtc.com/sessions-kurento-server/
+ * https://dev.to/rynobax_7/creating-a-multiplayer-game-with-webrtc
 
 
 ## Books
