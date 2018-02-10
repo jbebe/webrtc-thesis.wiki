@@ -31,15 +31,20 @@
 
  * https://webrtc.github.io/samples/
  * https://hn.algolia.com/?query=&sort=byPopularity&prefix&page=0&dateRange=all&type=story
+ * https://deepstreamhub.com/tutorials/protocols/webrtc-intro/
+ * https://bloggeek.me/how-many-users-webrtc-call/
+ * If you have time: https://hpbn.co/
+ * https://testrtc.com/sessions-kurento-server/
+
 
 ## Books
 
 ## Useful presentations
 
  * https://www.youtube.com/watch?v=Y1mx7cx6ckI
-  * covers solutions for server
-  * great material for thesis as it covers practical side of hosting the server for WebRTC
+   * covers solutions for server
+   * great material for thesis as it covers practical side of hosting the server for WebRTC
  * https://www.youtube.com/watch?v=PEXnbTyygi4
-  * Updates as of 2017 October
+   * Updates as of 2017 October
  * https://www.youtube.com/watch?v=m9QxBc0OeoI
-  * On squiggle's architecture(?)
+   * On squiggle's architecture(?)
