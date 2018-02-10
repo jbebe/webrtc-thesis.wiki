@@ -1,3 +1,8 @@
+## Questions
+
+ * What server should I use for multi-party chat?
+ * How to support all possible ways to serve clients behind NAT (UDP, TCP, 80/443)
+
 ## Topics to cover
 
  * Obviously, "What is WebRTC?"
@@ -6,7 +11,8 @@
 
 ## Technologies involved
 
- * STUN server
+ * STUN
+ * TURN
  * SDP
  * DTLS
  * SRTP
