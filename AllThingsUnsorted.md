@@ -25,3 +25,6 @@
 
 ## Books
 
+## Useful presentations
+
+ * https://www.youtube.com/watch?v=Y1mx7cx6ckI (covers solutions for server)
