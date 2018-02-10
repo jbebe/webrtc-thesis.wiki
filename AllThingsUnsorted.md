@@ -27,4 +27,6 @@
 
 ## Useful presentations
 
- * https://www.youtube.com/watch?v=Y1mx7cx6ckI (covers solutions for server)
+ * https://www.youtube.com/watch?v=Y1mx7cx6ckI
+  * covers solutions for server
+  * great material for thesis as it covers practical side of hosting the server for WebRTC
