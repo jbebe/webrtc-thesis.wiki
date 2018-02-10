@@ -1,0 +1,20 @@
+## Topics to cover
+
+ * Obviously, "What is WebRTC?"
+ * Workarounds in unsupported applications/devices
+ * Alternatives for P2P and streaming
+
+## Technologies involved
+
+ * STUN server
+ * SDP
+ * DTLS
+ * SRTP
+ * ...
+
+## Interesting websites
+
+ * https://webrtc.github.io/samples/
+
+## Books
+
