@@ -9,6 +9,7 @@
  * Obviously, "What is WebRTC?"
  * Workarounds in unsupported applications/devices
  * Alternatives for P2P and streaming
+ * Which server model is the best? (Mesh, MCU, SFU) [[link]](https://bloggeek.me/webrtc-multiparty-video-alternatives/)
 
 ## Technologies involved
 
