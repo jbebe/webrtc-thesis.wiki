@@ -2,7 +2,7 @@
 
  * What server should I use for multi-party chat?
  * How to support all possible ways to serve clients behind NAT (UDP, TCP, 80/443)
- * What about media-gateways? Say, I want to call a real phone, should we test it? 
+ * What about media-gateways? Say, I want to call a VoIP phone.
 
 ## Topics to cover
 
