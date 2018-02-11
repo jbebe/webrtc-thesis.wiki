@@ -1,7 +1,6 @@
 ## Weekly activity and schedules
 
-_under construction (see: [[link]](https://github.com/jbebe/webrtc-thesis/wiki/AllThingsUnsorted#user-content-questions))<br>
-Table will be finalized after each weekend._
+_Table will be finalized after each weekend._
 
 |Week|Task|
 |-|-|
