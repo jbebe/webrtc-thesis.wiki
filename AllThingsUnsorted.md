@@ -1,9 +1,10 @@
 ## Questions
 
- * What server should I use for multi-party chat?
+ * What server should I use for multi-party chat? (answer below)
  * How to support all possible ways to serve clients behind NAT (UDP, TCP, 80/443)
  * What about media-gateways? Say, I want to call a VoIP phone.
  * Should I use SSL? It says this kind of protocol really needs a secure channel.
+ * How do clients behind NAT reach other clients behind NAT? [answer](https://webrtchacks.com/an-intro-to-webrtcs-natfirewall-problem/)
 
 ## Notes
 
