@@ -5,7 +5,7 @@
  * What about media-gateways? Say, I want to call a VoIP phone.
  * Should I use SSL? It says this kind of protocol really needs a secure channel.
  * How do clients behind NAT reach other clients behind NAT? [answer](https://gist.github.com/mildred/b803e48801f9cdd8a4a8)
- * Preferred language? [Node.js](https://www.google.hu/amp/s/bloggeek.me/preferred-language-webrtc-development/amp/)
+ * Preferred language? [Node.js](https://www.google.hu/amp/s/bloggeek.me/preferred-language-webrtc-development/amp/) Typescript..? No bindings.
 
 ## Notes
 
