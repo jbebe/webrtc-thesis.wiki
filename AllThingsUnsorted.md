@@ -51,3 +51,5 @@
    * Updates as of 2017 October
  * https://www.youtube.com/watch?v=m9QxBc0OeoI
    * On squiggle's architecture(?)
+ * https://www.youtube.com/watch?v=nPnWIuAlphc
+  * basic end to end app
