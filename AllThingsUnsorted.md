@@ -38,6 +38,7 @@
  * If you have time: https://hpbn.co/
  * https://testrtc.com/sessions-kurento-server/
  * https://dev.to/rynobax_7/creating-a-multiplayer-game-with-webrtc
+ * https://webrtchacks.com/sdp-anatomy/
 
 
 ## Books
@@ -52,4 +53,4 @@
  * https://www.youtube.com/watch?v=m9QxBc0OeoI
    * On squiggle's architecture(?)
  * https://www.youtube.com/watch?v=nPnWIuAlphc
-  * basic end to end app
+   * basic end to end app
