@@ -39,6 +39,7 @@
  * https://testrtc.com/sessions-kurento-server/
  * https://dev.to/rynobax_7/creating-a-multiplayer-game-with-webrtc
  * https://webrtchacks.com/sdp-anatomy/
+ * https://bloggeek.me/webrtc-rtcpeerconnection-one-per-stream/
 
 
 ## Books
