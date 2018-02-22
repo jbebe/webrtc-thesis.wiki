@@ -41,6 +41,7 @@
  * https://webrtchacks.com/sdp-anatomy/
  * https://bloggeek.me/webrtc-rtcpeerconnection-one-per-stream/
  * https://www.netscan.co/blog/understanding-webrtc-connectivity/
+ * https://addpipe.com/blog/troubleshooting-webrtc-connection-issues/
 
 
 ## Books
