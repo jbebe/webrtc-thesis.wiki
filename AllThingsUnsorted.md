@@ -43,6 +43,7 @@
  * https://www.netscan.co/blog/understanding-webrtc-connectivity/
  * https://addpipe.com/blog/troubleshooting-webrtc-connection-issues/
  * https://webrtchacks.com/symmetric-nat/
+ * https://www.safaribooksonline.com/library/view/high-performance-browser/9781449344757/ch18.html
 
 
 ## Books
