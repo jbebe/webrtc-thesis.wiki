@@ -34,5 +34,9 @@ The maximum number of participants is controlled by the turn server's resources.
 ### UI plan
 
 [Channel view](/jbebe/webrtc-thesis/blob/master/chat/docs/channel-screen.draw.io.xml)
+
 [Main view](/jbebe/webrtc-thesis/blob/master/chat/docs/main-screen.draw.io.xml)
 
+![https://github.com/jbebe/webrtc-thesis/blob/master/discortc/docs/discortc-1.PNG](https://github.com/jbebe/webrtc-thesis/blob/master/discortc/docs/discortc-1.PNG)
+
+![https://github.com/jbebe/webrtc-thesis/blob/master/discortc/docs/discortc-2.PNG](https://github.com/jbebe/webrtc-thesis/blob/master/discortc/docs/discortc-2.PNG)
