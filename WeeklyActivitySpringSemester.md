@@ -6,15 +6,15 @@ _Table will be finalized after each weekend._
 |-|-|
 | **1** | **research [[backlog]](/jbebe/webrtc-thesis/wiki/AllThingsUnsorted)** |
 | **2** | **created PoC offline chat application <br> current state: chat (80%), media streaming (50%), file transfer (0%) <br> Created rtcController.js which contains `RtcHostController` and `RtcClientController`** |
-|3|research, planning poc |
-|4|research, planning poc |
-|5|research, implementation |
-|6|research, implementation |
-|7| implementation |
-|8| implementation |
-|9| implementation |
-|10| implementation |
-|11| implementation |
-|12| implementation |
-|13| working poc multi-party chat |
+|**3**|**Proof of concept chat is done, can be used over the internet with all its features with a default stun server. Started working on the final application. Only mockup, plan and frontend exists now.** |
+|4||
+|5||
+|6||
+|7||
+|8||
+|9||
+|10||
+|11||
+|12||
+|13||
 |14| preparing for presentation, finalizing thesis |
