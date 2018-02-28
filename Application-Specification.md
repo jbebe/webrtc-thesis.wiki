@@ -25,6 +25,7 @@ The maximum number of participants is controlled by the turn server's resources.
 1. Signaling server based on [this implementation](https://github.com/peers/peerjs-server/blob/master/lib/server.js)
 2. Fire up [STUN server](http://www.stunprotocol.org)
 3. Fire up [TURN server](https://github.com/coturn/coturn)
+4. [Use this](https://github.com/priologic/easyrtc) at client side.
 
 #### Features
 
