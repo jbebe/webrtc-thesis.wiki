@@ -19,8 +19,14 @@ ami itt felmerül még a user discovery kapcsán, hogy szeretnél-e user kezelé
 #### Basic application
 The application (later referred to as 'app') works like a big hall of users with the ability to create conversations with them. You can only create a conversation with one user but then you two have the ability to add more users to it. 
 
-#### Technical part
+#### Technical part (TODO-ish)
 The maximum number of participants is controlled by the turn server's resources. 
+
+1. Signaling server based on [this implementation](https://github.com/peers/peerjs-server/blob/master/lib/server.js)
+2. Fire up [STUN server](http://www.stunprotocol.org)
+3. Fire up [TURN server](https://github.com/coturn/coturn)
+
+#### Features
 
 |||
 |-|-|
