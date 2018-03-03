@@ -27,6 +27,12 @@ The maximum number of participants is controlled by the turn server's resources.
 3. Fire up [TURN server](https://github.com/coturn/coturn)
 4. [Use this](https://github.com/priologic/easyrtc) at client side.
 
+The server I have to write consists of two parts:
+ * websocket connection that handles SDP exchange
+ * a REST api that lists available users
+
+The api should be connected with the websocket server in a sense that when a user picks a user-id to chat with, the websocket must know about that information when it receives the request. I either create two different servers with MQTT communication or redis IPC, or create one that handles both. I'll do the latter one.
+
 #### Features
 
 |||
