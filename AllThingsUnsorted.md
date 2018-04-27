@@ -7,6 +7,10 @@
  * How do clients behind NAT reach other clients behind NAT? [answer](https://gist.github.com/mildred/b803e48801f9cdd8a4a8)
  * Preferred language? [Node.js](https://www.google.hu/amp/s/bloggeek.me/preferred-language-webrtc-development/amp/) Typescript..? No bindings.
 
+## Ideas
+
+ * If I use the same candidate ip when connecting, that would speed up the connection
+
 ## Notes
 
  * [Adapter.js](https://github.com/webrtc/adapter) is useful
